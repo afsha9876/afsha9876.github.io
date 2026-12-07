@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rehmate Afsha | Java Developer</title>
+  <meta name="description" content="Portfolio of Rehmate Afsha, Java and Spring Boot developer.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="progress"></div>
+
+  <header>
+    <a href="#home" class="logo">&lt;RA /&gt;</a>
+    <button id="menuBtn" aria-label="Open menu" aria-expanded="false">☰</button>
+    <nav id="nav">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+      <button id="themeBtn" aria-label="Switch theme">🌓</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div>
+        <p class="hello">Hi, I'm</p>
+        <h1>Rehmate Afsha</h1>
+        <h2><span id="typing">Java Developer</span><span class="cursor">|</span></h2>
+        <p>Computer Science graduate who builds backends with Java and Spring Boot, and frontends with React.</p>
+        <div class="buttons">
+          <a href="#projects" class="btn primary">View my work</a>
+          <a id="resumeLink" class="btn" download hidden>Download resume</a>
+        </div>
+      </div>
+
+      <div class="terminal">
+        <div class="bar"><i></i><i></i><i></i><span>try me</span></div>
+        <div id="output" aria-live="polite">Type "help" and press Enter.</div>
+        <form id="termForm">
+          <label for="cmd">$</label>
+          <input id="cmd" autocomplete="off" spellcheck="false" placeholder="help">
+        </form>
+      </div>
+    </section>
+
+    <section id="about" class="reveal">
+      <h3>About me</h3>
+      <p>I completed my B.E. in Computer Science (2022–2026) at S T J Institute of Technology, Ranebennur. I trained in Java Full Stack at JSpiders, Bengaluru, and I enjoy backend development: REST APIs, databases and secure login.</p>
+      <div class="stats">
+        <div><b>8.61</b><span>CGPA</span></div>
+        <div><b>2</b><span>Internships</span></div>
+        <div><b id="projectCount">6</b><span>Projects</span></div>
+      </div>
+    </section>
+
+    <section id="skills" class="reveal">
+      <h3>Skills</h3>
+      <div class="grid">
+        <article class="card"><h4>Backend</h4><ul class="tags"><li>Java</li><li>Spring</li><li>Spring Boot</li><li>Spring Security</li><li>JWT</li><li>Hibernate</li><li>JPA</li><li>Node.js</li><li>Express.js</li></ul></article>
+        <article class="card"><h4>Frontend</h4><ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>TypeScript</li><li>React</li><li>Vite</li><li>Bootstrap</li></ul></article>
+        <article class="card"><h4>Databases</h4><ul class="tags"><li>SQL</li><li>MySQL</li><li>PostgreSQL</li><li>MongoDB</li><li>SQLite</li></ul></article>
+        <article class="card"><h4>Tools and more</h4><ul class="tags"><li>Git</li><li>GitHub</li><li>Postman</li><li>C</li></ul></article>
+      </div>
+    </section>
+
+    <section id="projects" class="reveal">
+      <h3>Projects</h3>
+      <div id="filters">
+        <button class="active" data-filter="all">All</button>
+        <button data-filter="java">Java</button>
+        <button data-filter="react">React</button>
+        <button data-filter="other">Other</button>
+      </div>
+      <div id="projectGrid" class="grid"></div>
+    </section>
+
+    <section id="experience" class="reveal">
+      <h3>Experience and training</h3>
+      <div class="timeline">
+        <div><time>Feb – May 2025</time><h4>MERN Stack Developer Intern</h4><p>Global Technologies Pvt. Ltd.</p></div>
+        <div><time>Nov – Dec 2023</time><h4>Web Development Intern</h4><p>Elewayte</p></div>
+        <div><time>Training</time><h4>Java Full Stack</h4><p>JSpiders, Bengaluru</p></div>
+      </div>
+      <h3>Certifications</h3>
+      <ul class="tags"><li>Ethical Hacking (NPTEL)</li><li>Data Structures using C (NPTEL)</li><li>AI &amp; ML</li><li>Data Visualization with Python</li></ul>
+    </section>
+
+    <section id="contact" class="reveal">
+      <h3>Contact</h3>
+      <p>I'm looking for fresher Java, backend and full-stack roles. Let's talk.</p>
+      <div id="socials" class="buttons"></div>
+    </section>
+  </main>
+
+  <footer>© <span id="year"></span> Rehmate Afsha</footer>
+  <script src="script.js"></script>
+</body>
+</html>
